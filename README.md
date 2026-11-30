@@ -53,7 +53,7 @@
 <h2 align="center">Установка</h2>
 
 ```sh
-git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ> ~/.local/share/glyph
+git clone https://github.com/SasiskaMine/Glyph-rice-ru.git ~/.local/share/glyph
 ~/.local/share/glyph/install.sh                  # Arch: пакеты, сервисы, симлинки, SDDM
 ~/.local/share/glyph/install.sh --links          # любой дистрибутив: только симлинки
 ```
